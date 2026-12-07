@@ -1,1 +1,1 @@
-Current undergraduate at the University of California, Berkeley.
+M.S. in Statistics at UCLA
