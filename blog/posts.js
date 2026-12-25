@@ -1,9 +1,9 @@
 window.blogPosts = {
-    "music": [
+    "example": [
         {
-            "filename": "top10albums2025.md",
-            "title": "Top 10 Albums of 2025",
-            "date": "1 January 2026"
+            "filename": "example.md",
+            "title": "title",
+            "date": "date"
         }
     ]
 };
